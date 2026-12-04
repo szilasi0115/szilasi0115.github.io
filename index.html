@@ -119,6 +119,14 @@
   }
   .embed .load.has-cover:hover .pill { filter: brightness(.96); }
 
+  .embed.pdf { display: block; overflow: hidden; }
+  .embed.pdf img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+  .embed.pdf:hover img { transform: scale(1.02); }
+  .embed.pdf .pill {
+    position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%);
+    display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: var(--accent-ink);
+    font-weight: 700; font-size: 16px; padding: 12px 20px; border-radius: 999px; box-shadow: 0 6px 20px rgba(0,0,0,.25); white-space: nowrap;
+  }
   /* Contact */
   .contact { text-align: center; }
   .contact .cta { justify-content: center; }
@@ -228,8 +236,8 @@
     <section id="projects">
       <h2><span data-lang="hu">Riportok</span><span data-lang="en">Reports</span></h2>
       <p class="sub">
-        <span data-lang="hu">Interaktív riportok – kattints a betöltéshez, és próbáld ki a szűrőket és a navigációt.</span>
-        <span data-lang="en">Interactive reports – click to load, then try the filters and navigation.</span>
+        <span data-lang="hu">Válogatás a riportjaimból – az interaktív riportoknál kattints a betöltéshez, és próbáld ki a szűrőket és a navigációt.</span>
+        <span data-lang="en">A selection of my reports – for the interactive ones, click to load and try the filters and navigation.</span>
       </p>
 
       <div class="projects">
@@ -237,7 +245,57 @@
         <article class="project">
           <div class="meta">
             <div>
-              <div class="num">01 · <span data-lang="hu">Pénzügy</span><span data-lang="en">Finance</span></div>
+              <div class="num">01 · <span data-lang="hu">Készlet és beszerzés</span><span data-lang="en">Inventory &amp; purchasing</span></div>
+              <h3><span data-lang="hu">Készletgazdálkodás és beszerzés</span><span data-lang="en">Inventory &amp; Purchasing</span></h3>
+              <p>
+                <span data-lang="hu">Készlet- és beszerzési riport, amely négy gyakorlati kérdésre ad választ: mit kell most megrendelni, miből van túl sok, mennyire megbízhatók a beszállítók, és hogyan alakul a készletérték. Termék- és raktárszintű készletstátuszt, beszállítói teljesítményt és ABC-elemzést mutat be, vezetői javaslatokkal.</span>
+                <span data-lang="en">An inventory and purchasing report built around four practical questions: what to order now, where stock is too high, how reliable suppliers are, and how inventory value develops. It covers stock status by product and warehouse, supplier performance and ABC analysis, with management recommendations.</span>
+              </p>
+              <ul class="chips">
+                <li><span data-lang="hu">Készletgazdálkodás</span><span data-lang="en">Inventory management</span></li>
+                <li><span data-lang="hu">Beszállítói teljesítmény</span><span data-lang="en">Supplier performance</span></li>
+                <li><span data-lang="hu">ABC-elemzés</span><span data-lang="en">ABC analysis</span></li>
+              </ul>
+            </div>
+            <a class="btn" href="assets/keszlet-report.pdf" target="_blank" rel="noopener">
+              <span data-lang="hu">PDF megnyitása ↗</span><span data-lang="en">Open PDF ↗</span>
+            </a>
+          </div>
+          <a class="embed pdf" href="assets/keszlet-report.pdf" target="_blank" rel="noopener">
+            <img src="assets/keszlet-cover.webp" alt="Készletgazdálkodás és beszerzés / Inventory &amp; Purchasing" loading="lazy" width="1600" height="917">
+            <span class="pill">📄 <span data-lang="hu">Teljes riport (PDF)</span><span data-lang="en">Full report (PDF)</span></span>
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="meta">
+            <div>
+              <div class="num">02 · <span data-lang="hu">Logisztika</span><span data-lang="en">Logistics</span></div>
+              <h3><span data-lang="hu">Logistics Performance Hub</span><span data-lang="en">Logistics Performance Hub</span></h3>
+              <p>
+                <span data-lang="hu">Egy logisztikai vállalkozás kontinenseken átívelő értékesítési teljesítményének elemzése 2022 és 2024 között: árbevétel, szállítmányok száma és státusza, átlagos szállítási idő, valamint régiónként a csapatok és a legsikeresebb értékesítők teljesítménye.</span>
+                <span data-lang="en">An analysis of a logistics company's sales performance across continents from 2022 to 2024: revenue, shipment volume and status, average delivery time, and team and top salesperson performance by region.</span>
+              </p>
+              <ul class="chips">
+                <li><span data-lang="hu">Logisztika</span><span data-lang="en">Logistics</span></li>
+                <li><span data-lang="hu">Értékesítés</span><span data-lang="en">Sales</span></li>
+                <li><span data-lang="hu">Régiós elemzés</span><span data-lang="en">Regional analysis</span></li>
+              </ul>
+            </div>
+            <a class="btn" href="assets/logistics-report.pdf" target="_blank" rel="noopener">
+              <span data-lang="hu">PDF megnyitása ↗</span><span data-lang="en">Open PDF ↗</span>
+            </a>
+          </div>
+          <a class="embed pdf" href="assets/logistics-report.pdf" target="_blank" rel="noopener">
+            <img src="assets/logistics-cover.webp" alt="Logistics Performance Hub / Logistics Performance Hub" loading="lazy" width="1600" height="917">
+            <span class="pill">📄 <span data-lang="hu">Teljes riport (PDF)</span><span data-lang="en">Full report (PDF)</span></span>
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="meta">
+            <div>
+              <div class="num">03 · <span data-lang="hu">Pénzügy</span><span data-lang="en">Finance</span></div>
               <h3><span data-lang="hu">Főkönyvi riport</span><span data-lang="en">General Ledger Report</span></h3>
               <p>
                 <span data-lang="hu">Eredménykimutatás és mérleg, nyers főkönyvi adatokból felépítve – egy vállalkozás pénzügyi helyzetének elemzéséhez.</span>
@@ -259,7 +317,7 @@
         <article class="project">
           <div class="meta">
             <div>
-              <div class="num">02 · <span data-lang="hu">Értékesítés</span><span data-lang="en">Sales</span></div>
+              <div class="num">04 · <span data-lang="hu">Értékesítés</span><span data-lang="en">Sales</span></div>
               <h3><span data-lang="hu">E-book eszközök értékesítése</span><span data-lang="en">E-book Device Sales</span></h3>
               <p>
                 <span data-lang="hu">Egy nagyvállalat 2021-es termékértékesítési teljesítményének elemzése.</span>
@@ -281,7 +339,7 @@
         <article class="project">
           <div class="meta">
             <div>
-              <div class="num">03 · <span data-lang="hu">Felhasználói viselkedés</span><span data-lang="en">User behaviour</span></div>
+              <div class="num">05 · <span data-lang="hu">Felhasználói viselkedés</span><span data-lang="en">User behaviour</span></div>
               <h3><span data-lang="hu">Netflix használati elemzés</span><span data-lang="en">Netflix Usage Analysis</span></h3>
               <p>
                 <span data-lang="hu">Dashboard a Netflix-használati szokásokról, egyesült államokbeli és kanadai felhasználói adatok alapján.</span>
@@ -336,7 +394,7 @@
   function setLang(lang) {
     html.setAttribute('lang', lang);
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang)); });
-    document.querySelectorAll('.embed .load').forEach(function (el) { renderPlaceholder(el.parentNode); });
+    document.querySelectorAll('.embed[data-src] .load').forEach(function (el) { renderPlaceholder(el.parentNode); });
     try { localStorage.setItem('lang', lang); } catch (e) {}
   }
 
@@ -375,7 +433,7 @@
   }
 
   setLang(initial);
-  document.querySelectorAll('.embed').forEach(renderPlaceholder);
+  document.querySelectorAll('.embed[data-src]').forEach(renderPlaceholder);
 })();
 </script>
 </body>
